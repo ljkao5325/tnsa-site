@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TNSA 籌備處｜供應鏈資訊安全評估</title>
+  <meta name="description" content="TNSA 籌備處：協助台灣企業進行供應鏈資安自評，逐步達到資安成熟度。" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: 'Noto Sans TC', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+    .container { max-width: 72rem; margin:auto; padding:0 1rem; }
+    .btn { border-radius: 0.75rem; padding: 0.5rem 1rem; font-weight: 600; display:inline-block; text-align:center; }
+    .card { border-radius: 1rem; border: 1px solid rgb(226 232 240); background: white; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+  <!-- NAV -->
+  <div class="sticky top-0 z-50 border-b bg-white/80 backdrop-blur">
+    <div class="container h-14 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2 font-semibold text-slate-900">TNSA 籌備處｜Supply Chain Cybersecurity Governance Initiative</a>
+      <div class="flex items-center gap-3">
+       <nav class="hidden md:flex items-center gap-6 text-sm">
+         <a id="nav-purpose" href="#purpose" class="hover:text-slate-900">設立宗旨</a>
+         <a id="nav-organization" href="#organization" class="hover:text-slate-900">組織定位與任務</a>
+         <a id="nav-operation" href="#operation" class="hover:text-slate-900">運作機制</a>
+         <a id="nav-members" href="#members" class="hover:text-slate-900">組織成員</a>
+         <a id="nav-faq" href="#faq" class="hover:text-slate-900">常見問題</a>
+         <a id="nav-signup" href="#signup" class="hover:text-slate-900 font-semibold text-blue-600">報名自評試點</a>
+       </nav>
+       <button id="langToggle" class="ml-4 border border-slate-400 rounded-lg px-3 py-1 text-sm hover:bg-slate-100">English</button>
+     </div>
+    </div>
+  </div>
+
+  <!-- ZH CONTENT -->
+  <div id="content-zh">
+    <header class="relative overflow-hidden">
+      <div class="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-700"></div>
+      <div class="relative container py-16 text-white">
+        <h1 class="text-4xl sm:text-5xl font-bold">TNSA 籌備處</h1>
+        <p class="mt-4 text-lg text-slate-200"> 協助中小企業以低門檻建立自評能力，並持續強化證據與治理流程，逐步達到所需的資安成熟度。</p>
+      </div>
+    </header>
+
+    <section id="purpose" class="container py-10">
+      <h2 class="text-2xl font-bold">成立宗旨  </h2>
+      <p class="mt-4 text-slate-700">為協助台灣企業建立符合國際標準的供應鏈資安治理機制，並因應跨國供應鏈對自評與稽核能力日益提升的需求，特設立「台灣網路資安協會籌備處」（以下簡稱 TNSA 籌備處）。TNSA 參考各國供應鏈資安評級與治理架構的精神，包括日本的成熟度評級概念、美國 NIST SP 800-171/CMMC、自我評量制度與歐盟 NIS2 的監管要求，同時結合台灣產業特性，致力於發展具本地適用性的自評模式與成熟度治理框架，為未來正式成立「台灣網路資安協會（TNSA）」奠定制度根基。
+      </p>
+     </section>
+
+    <section id="organization" class="container py-10">
+      <h2 class="text-2xl font-bold">組織定位與任務 (Role and Mission)</h2>
+      <p class="mt-4 text-slate-700">TNSA 籌備處為中立性的資安治理推動平台，旨在協助台灣企業導入適用之供應鏈資安自評與成熟度治理機制，其主要職責如下：</p>
+      <ul class="mt-3 list-disc list-inside text-slate-700 space-y-1">
+        <li>參考國際供應鏈資安成熟度模型之精神，建立適用於台灣產業的評估與治理架構。</li>
+        <li>負責推動制度本地化、工具開發維運與試點專案管理。</li>
+        <li>制度推廣：舉辦教育訓練與說明會，協助企業理解自評要求與成熟度提升路徑。</li>
+        <li>國際對接：與國際治理框架保持一致性，促進台灣企業在跨國供應鏈中的資安互信與接軌。</li>
+      </ul>
+    </section>
+
+    <section id="operation" class="container py-10">
+      <h2 class="text-2xl font-bold">運作機制</h2>
+      <h3 class="mt-4 font-semibold text-slate-800">一、三軸治理模式</h3>
+      <div class="mt-4 overflow-x-auto">
+        <table class="min-w-full text-sm text-left border-collapse">
+          <thead class="bg-slate-100 text-slate-700">
+            <tr>
+              <th class="border px-3 py-2">軸向</th>
+              <th class="border px-3 py-2">主要角色</th>
+              <th class="border px-3 py-2">職能任務</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="border px-3 py-2">制度轉譯軸</td>
+              <td class="border px-3 py-2">TNSA 技術顧問群</td>
+              <td class="border px-3 py-2">條文映射、工具設計、佐證標準</td>
+            </tr>
+            <tr>
+              <td class="border px-3 py-2">試點驗證軸</td>
+              <td class="border px-3 py-2">供應鏈企業群</td>
+              <td class="border px-3 py-2">自評實施、資料回傳、改善回饋</td>
+            </tr>
+            <tr>
+              <td class="border px-3 py-2">資料回饋軸</td>
+              <td class="border px-3 py-2">TNSA 籌備處</td>
+              <td class="border px-3 py-2">整合評估結果、編制報告，並就制度運作進行意見交換與改善建議</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="mt-8 font-semibold text-slate-800">二、運作流程</h3>
+      <ul class="mt-3 list-disc list-inside text-slate-700 space-y-1">
+        <li>制度導入：參考國際供應鏈資安治理架構與成熟度模型之條文與基準，調整為適用台灣產業的版本。</li>
+        <li>工具轉譯：TNSA 籌備處將國際治理要求本地化，轉化為可稽核、可落地的工具組與作業指引。</li>
+        <li>企業試點：領航企業帶動供應商完成自評與上傳。</li>
+        <li>外部驗證：與第三方審查機構合作進行抽核與獨立查證。</li>
+        <li>結果回饋：彙整群體稽核成果，形成整體報告，並提供制度改善建議以提升跨組織之資安互信。</li>
+      </ul>
+    </section>
+
+    <section id="members" class="container py-10">
+      <h2 class="text-2xl font-bold">組織成員與顧問</h2>
+      <ul class="mt-3 list-disc list-inside text-slate-700 space-y-1">
+        
+        <li>召集人／研究主持：高立箴 教授（德明財經科技大學）
+            <br><span class="text-slate-600 text-sm">負責整體制度設計、治理架構研究與跨國供應鏈議題統籌。</span>
+        </li>
+        
+        <li>領航顧問／供應鏈試點策略顧問 (待指派) 
+            <br><span class="text-slate-600 text-sm">提供供應鏈治理策略、試點導入與制度成熟度推動建議。</span>
+        </li>
+        
+        <li>技術協力：創嘉科技股份有限公司
+            <br><span class="text-slate-600 text-sm">協助工具組開發、制度本地化技術支持與企業導入輔導。</span>
+        </li>
+        
+        <li>第三方專業諮詢：林應祥 經理（BSI Taiwan, 英國標準協會）
+            <br><span class="text-slate-600 text-sm">提供國際標準、稽核方法與第三方驗證相關專業諮詢。</span>
+        </li>
+        
+        <li>國際顧問／制度交流窗口：當間政義  教授（日本和光大學）
+            <br><span class="text-slate-600 text-sm">協助國際交流、治理理念對話與跨國制度趨勢研究。</span>
+        </li>
+
+        <li>秘書聯絡／行政窗口：tnsa.office@proton.me
+            <br><span class="text-slate-600 text-sm">負責行政協調、文件管理與組織日常事務。</span>
+        </li>
+
+      </ul>
+    </section>
+
+    <section id="faq" class="container py-10">
+      <h2 class="text-2xl font-bold">常見問題（FAQ）</h2>
+      <details class="mt-4 border rounded p-3">
+        <summary class="font-semibold">TNSA 準備室目前有哪些具體活動？</summary>
+        <p class="mt-2 text-slate-700">針對台灣供應鏈企業，推動自評工具試行、教育訓練與指南編制，協助企業建立具稽核性並符合國際標準之供應鏈資安管理與治理體系。</p>
+      </details>
+    </section>
+
+    <section id="signup" class="container py-10">
+      <h2 class="text-2xl font-bold">報名自評試點</h2>
+      <p class="mt-4 text-slate-700">請使用下方按鈕前往 Google 表單完成報名：</p>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSdessmEmqThfw_EDvgatMDmVaMxyvJfFCMIxuqr1VIWx8YBnw/viewform?usp=header" target="_blank" rel="noopener noreferrer" class="btn bg-slate-900 text-white hover:bg-slate-800">前往 Google 表單</a>
+      <p class="mt-3 text-xs text-slate-500 break-all">備用連結（可複製貼上）：https://docs.google.com/forms/d/e/1FAIpQLSdessmEmqThfw_EDvgatMDmVaMxyvJfFCMIxuqr1VIWx8YBnw/viewform?usp=header</p>
+    </section>
+  </div>
+
+  <!-- JA CONTENT -->
+  <div id="content-ja" class="hidden">
+    <header class="relative overflow-hidden">
+      <div class="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-700"></div>
+      <div class="relative container py-16 text-white">
+        <h1 class="text-4xl sm:text-5xl font-bold">TNSA Preparatory Office</h1>
+        <p class="mt-4 text-lg text-slate-200"> Supporting Taiwanese enterprises in conducting supply chain cybersecurity self-assessments and progressively achieving higher levels of cybersecurity maturity.</p>
+      </div>
+    </header>
+
+    <section id="purpose-ja" class="container py-10">
+      <h2 class="text-2xl font-bold">Purpose </h2>
+      <p class="mt-4 text-slate-700">
+           To help Taiwanese enterprises establish internationally aligned supply chain cybersecurity governance mechanisms—and to respond to the growing expectations for self-assessment and audit  
+           readiness across global supply chains—the Taiwan Network Security Association Preparatory Office (TNSA Preparatory Office) was established.
+         <br><br>
+          Building on internationally recognized supply chain cybersecurity frameworks—including maturity concepts from Japan, the U.S. NIST SP 800-171/CMMC model, and regulatory elements of the EU 
+          NIS2 directive—TNSA develops localized self-assessment approaches and maturity-based governance frameworks tailored to Taiwan’s industrial landscape. These efforts lay the institutional 
+          foundation for the future establishment of the Taiwan Network Security Association (TNSA).
+     </p>
+    </section>
+
+    <section id="organization-ja" class="container py-10">
+      <h2 class="text-2xl font-bold">Role and Mission</h2>
+      <p class="mt-4 text-slate-700">
+          The TNSA Preparatory Office serves as a neutral platform for promoting supply chain cybersecurity governance. 
+          Its mission is to support Taiwanese enterprises in adopting suitable self-assessment practices and maturity-based governance mechanisms. 
+          The key responsibilities of the TNSA Preparatory Office are as follows:
+      </p>
+
+      <ul class="mt-3 list-disc list-inside text-slate-700 space-y-1">
+        <li>Develop assessment and governance frameworks tailored to Taiwan’s industries, drawing on the principles of international supply chain cybersecurity maturity models.</li>
+        <li>Lead the localization of governance requirements, develop and maintain toolkits, and oversee pilot projects across industries.</li>
+        <li>Promote the governance model through training programs and briefing sessions, helping enterprises understand self-assessment requirements and maturity improvement pathways.</li>
+        <li>Ensure alignment with international governance frameworks to strengthen cybersecurity trust and cross-border interoperability within global supply chains.</li>
+      </ul>
+    </section>
+
+    <section id="operation" class="container py-10">
+      <h2 class="text-2xl font-bold">Operational Mechanism</h2>
+      <h3 class="mt-4 font-semibold text-slate-800">1. Three-Axis Governance Model</h3>
+      <div class="mt-4 overflow-x-auto">
+        <table class="min-w-full text-sm text-left border-collapse">
+          <thead class="bg-slate-100 text-slate-700">
+             <tr>
+                      <th class="border px-3 py-2">Axis</th>
+                      <th class="border px-3 py-2">Primary Role</th>
+                      <th class="border px-3 py-2">Key Responsibilities</th>
+             </tr>
+         </thead>
+         <tbody>
+            <tr>
+                  <td class="border px-3 py-2">Framework Localization Axis</td>
+                  <td class="border px-3 py-2">TNSA Technical Advisory Group</td>
+                  <td class="border px-3 py-2">Clause mapping, toolkit design, and evidence criteria development</td>
+           </tr>
+           
+           <tr>
+                 <td class="border px-3 py-2">Pilot Verification Axis</td>
+                 <td class="border px-3 py-2">Participating Supply Chain Enterprises</td>
+                 <td class="border px-3 py-2">Self-assessment execution, data submission, and improvement feedback</td>
+           </tr>
+           
+           <tr>
+                <td class="border px-3 py-2">Data Feedback & Analysis Axis</td>
+                <td class="border px-3 py-2">TNSA Preparatory Office</td>
+                <td class="border px-3 py-2">Consolidation of assessment results, preparation of evaluation reports, and provision of recommendations for system refinement and operational improvements</td>
+          </tr>
+        </tbody>
+       </table>
+      </div>
+
+      <h3 class="mt-8 font-semibold text-slate-800">2. Operational Process</h3>
+      <ul class="mt-3 list-disc list-inside text-slate-700 space-y-1">
+            
+             <li>
+                <strong>Framework Introduction:</strong> 
+                 Adapting the clauses and baseline requirements of international supply chain cybersecurity governance and maturity models into a version suitable for Taiwan’s industrial environment.
+            </li>
+
+            <li>
+               <strong>Toolkit Localization:</strong> 
+                Localizing international governance requirements into auditable and practical toolkits and operational guidelines led by the TNSA Preparatory Office.
+           </li>
+
+            <li>
+               <strong>Pilot Implementation:</strong> 
+               Lead enterprises guide their suppliers in completing self-assessments and uploading relevant information.
+           </li>
+
+           <li>
+              <strong>External Validation:</strong> 
+              Collaborating with independent third-party assessment bodies to conduct sampling audits and verification.
+          </li>
+
+          <li>
+             <strong>Result Feedback:</strong> 
+             Consolidating group assessment results into a comprehensive report and providing recommendations to strengthen cross-organizational cybersecurity trust and improve governance mechanisms.
+         </li>
+     
+     </ul>
+  </section>
+
+    <section id="members" class="container py-10">
+      <h2 class="text-2xl font-bold">Organization Members and Advisors</h2>
+      <ul class="mt-3 list-disc list-inside text-slate-700 space-y-1">
+         <li>
+           <strong>Convener / Principal Research Lead:</strong> Prof. LieJane Kao (Takming University of Science and Technology)
+           <br><span class="text-slate-600 text-sm">
+              Responsible for overall framework design, governance architecture research, and coordination of cross-border supply chain initiatives.
+           </span>
+        </li>
+
+        <li>
+            <strong>Lead Advisor / Supply Chain Pilot Strategy Advisor (To be appointed)</strong>
+            <br><span class="text-slate-600 text-sm">
+              Provides guidance on supply chain governance strategies, pilot implementation, and maturity development recommendations.
+           </span>
+        </li>
+
+        <li>
+           <strong>Technical Partner:</strong> Tronplus Technology Co., Ltd.
+           <br><span class="text-slate-600 text-sm">
+                Supports toolkit development, framework localization, and enterprise implementation assistance.
+           </span>
+       </li>
+
+       <li>
+          <strong>Third-Party Professional Consultation:</strong> Ying-Hsiang Lin, Manager (BSI Taiwan, British Standards Institution)
+          <br><span class="text-slate-600 text-sm">
+            Provides expertise on international standards, audit methodologies, and third-party verification practices.
+          </span>
+      </li>
+
+       <li>
+           <strong>International Advisor / Governance Exchange Liaison:</strong> Prof. Masayoshi Tokema (Wako University, Japan)
+           <br><span class="text-slate-600 text-sm">
+              Facilitates international dialogue, governance concept exchange, and research on cross-border regulatory trends.
+           </span>
+       </li>
+
+        <li>
+           <strong>Secretariat / Administrative Contact:</strong> tnsa.office@proton.me
+           <br><span class="text-slate-600 text-sm">
+             Responsible for administrative coordination, documentation management, and day-to-day organizational operations.
+           </span>
+       </li>
+
+      </ul>
+    </section>
+
+    <section id="faq-ja" class="container py-10">
+      <h2 class="text-2xl font-bold">Frequently Asked Questions (FAQ)</h2>
+      <details class="mt-4 border rounded p-3">
+        <summary class="font-semibold">What activities is the TNSA Preparatory Office currently undertaking?</summary>
+        <p class="mt-2 text-slate-700">The TNSA Preparatory Office promotes the trial adoption of self-assessment tools, conducts training programs, and develops practical guidelines to help Taiwanese 
+             supply chain enterprises establish auditable and internationally aligned cybersecurity governance systems.
+        </p>
+      </details>
+    </section>
+
+    <section id="signup-ja" class="container py-10">
+      <h2 class="text-2xl font-bold">Register for the Self-Assessment Pilot</h2>
+      <p class="mt-4 text-slate-700">Please use the button below to access the Google Form and complete your registration:</p>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSdessmEmqThfw_EDvgatMDmVaMxyvJfFCMIxuqr1VIWx8YBnw/viewform?usp=header" target="_blank" rel="noopener noreferrer" class="btn bg-slate-900 text-white hover:bg-slate-800">Go to Google Form</a>
+      <p class="mt-3 text-xs text-slate-500 break-all">Backup link (copy & paste):  
+            https://docs.google.com/forms/d/e/1FAIpQLSdessmEmqThfw_EDvgatMDmVaMxyvJfFCMIxuqr1VIWx8YBnw/viewform?usp=header
+      </p>
+    </section>
+  </div>
+
+  <footer class="border-t bg-white/70">
+    <div class="container py-6 text-sm text-slate-600 text-center">© 2025 TNSA Preparatory Office · Pilot Governance Initiative</div>
+  </footer>
+
+  <script>
+    const langToggle = document.getElementById('langToggle');
+    const zh = document.getElementById('content-zh');
+    const ja = document.getElementById('content-ja');
+    const nav = {
+      purpose: document.getElementById('nav-purpose'),
+      organization: document.getElementById('nav-organization'),
+      operation: document.getElementById('nav-operation'),
+      members: document.getElementById('nav-members'),
+      faq: document.getElementById('nav-faq'),
+      signup: document.getElementById('nav-signup')
+    };
+
+    let current = 'zh';
+
+    function setNav(lang){
+      if(lang==='zh'){
+        nav.purpose.href = '#purpose';
+        nav.organization.href = '#organization';
+        nav.operation.href = '#operation';
+        nav.members.href = '#members';
+        nav.faq.href = '#faq';
+        nav.signup.href = '#signup';
+        nav.purpose.textContent = '設立宗旨';
+        nav.organization.textContent = '組織定位';
+        nav.operation.textContent = '運作機制';
+        nav.members.textContent = '組織成員';
+        nav.faq.textContent = '常見問題';
+        nav.signup.textContent = '報名自評試點';
+      }else{
+        nav.purpose.href = '#purpose-ja';
+        nav.organization.href = '#organization-ja';
+        nav.operation.href = '#operation-ja';
+        nav.members.href = '#members-ja';
+        nav.faq.href = '#faq-ja';
+        nav.signup.href = '#signup-ja';
+        nav.purpose.textContent = 'Purpose';
+        nav.organization.textContent = 'Role & Mission';
+        nav.operation.textContent = 'Operational Mechanism';
+        nav.members.textContent = 'Members & Advisors';
+        nav.faq.textContent = 'FAQ';
+        nav.signup.textContent = 'Pilot Registration';
+      }
+    }
+
+    langToggle.addEventListener('click',()=>{
+      if(current==='zh'){
+        zh.classList.add('hidden');
+        ja.classList.remove('hidden');
+        langToggle.textContent='中文';
+        current='ja';
+        setNav('ja');
+      }else{
+        ja.classList.add('hidden');
+        zh.classList.remove('hidden');
+        langToggle.textContent='English';
+        current='zh';
+        setNav('zh');
+      }
+    });
+  </script>
+</body>
+</html>
